@@ -12,4 +12,4 @@ The statuses below reflect the register at the submitted application revision. S
 | [0009](https://github.com/ahmaddaghlas55/Qaryati-AdvSWE/blob/894b0efce325740a957c778ee6ef62059a8a41ee/docs/adr/0009-roles-and-verification-workflow.md) | Roles and verification workflow | Accepted |
 | [0010](https://github.com/ahmaddaghlas55/Qaryati-AdvSWE/blob/894b0efce325740a957c778ee6ef62059a8a41ee/docs/adr/0010-authentication-tokens-and-hashing.md) | Authentication tokens and hashing | Accepted |
 | [0011](https://github.com/ahmaddaghlas55/Qaryati-AdvSWE/blob/894b0efce325740a957c778ee6ef62059a8a41ee/docs/adr/0011-docker-compose-and-local-database-port.md) | Docker Compose and local database port | Proposed |
-| [0012](https://github.com/ahmaddaghlas55/Qaryati-AdvSWE/blob/894b0efce325740a957c778ee6ef62059a8a41ee/docs/adr/0012-api-documentation-tool.md) | API documentation tool | Proposed |
+| [0012](https://github.com/ahmaddaghlas55/Qaryati-AdvSWE/blob/894b0efce325740a957c778ee6ef62059a8a41ee/docs/adr/0012-api-documentation-tool.md) | API documentation tool | Proposed |.
